@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.admin-index {
+    background-color: #F3F4F6;
+}
+
+.header-box {
+    background-color: #D1D5DB;
+    height: 50px;
+    width: 100%;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.max-box {
+    display: flex;
+    gap: 20px;
+}
+
+.menu-box {
+    width: 200px;
+    height: 500px;
+    background-color: #1E3A8A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.min-box {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    width: 100%;
+    
+}
+
+.body-box {
+    height: 400px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-box {
+    height: 50px;
+    background-color: #CBD5E1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
